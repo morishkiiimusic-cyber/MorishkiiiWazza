@@ -663,128 +663,7 @@
                     </div>
 
                 </div>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Morishkiii | khataza</title>
 
-<style>
-body {
-    background: #080f08;
-    color: white;
-    font-family: Arial, sans-serif;
-    text-align: center;
-    padding: 20px;
-}
-
-.video-container {
-    max-width: 750px;
-    margin: 30px auto;
-}
-
-.video-frame {
-    border: 2px solid #00ff55;
-    border-radius: 12px;
-    overflow: hidden;
-    animation: greenGlow 2s infinite alternate;
-}
-
-@keyframes greenGlow {
-    from {
-        box-shadow: 0 0 4px #00ff55;
-    }
-    to {
-        box-shadow: 0 0 18px #00ff55,
-                    0 0 30px rgba(0,255,85,0.5);
-    }
-}
-
-video {
-    width: 100%;
-    display: block;
-    background: black;
-}
-
-.video-info {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 12px;
-    margin-top: 15px;
-}
-
-.views {
-    color: #00ff55;
-    font-size: 14px;
-}
-
-.download-btn {
-    background: #00aa44;
-    color: white;
-    padding: 10px 18px;
-    border-radius: 5px;
-    text-decoration: none;
-    font-weight: bold;
-}
-
-.download-btn:hover {
-    background: #00ff55;
-    color: black;
-}
-</style>
-</head>
-
-<body>
-
-<div class="video-container">
-
-    <h2> MORISHKIII | khataza </h2>
-
-    <div class="video-frame">
-        <video id="myVideo" controls playsinline>
-            <source src="your-video.mp4" type="video/mp4">
-            Your browser does not support video playback.
-        </video>
-    </div>
-
-    <div class="video-info">
-
-        <div class="views">
-            👁 <span id="viewCount">0</span> Views
-        </div>
-
-        <a href="lv_0_20261215125750 (1).mp4"
-           class="download-btn"
-           download="Morishkiii-Video.mp4">
-           ⬇ Download Video
-        </a>
-
-    </div>
-</div>
-
-<script>
-const video = document.getElementById("myVideo");
-
-// Basic local view counter
-let views = Number(localStorage.getItem("morishkiiiViews")) || 0;
-
-document.getElementById("viewCount").textContent = views;
-
-let counted = false;
-
-video.addEventListener("play", function() {
-    if (!counted) {
-        views++;
-        localStorage.setItem("morishkiiiViews", views);
-        document.getElementById("viewCount").textContent = views;
-        counted = true;
-    }
-});
-
-video.addEventListener("ended", function() {
-    counted = false;
-});
-</script>
             </section>
 
 
@@ -858,6 +737,227 @@ video.addEventListener("ended", function() {
             </section>
 
         </main>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Morishkiii | KHATHAZA.</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background: #080f08;
+    color: white;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding: 15px;
+}
+
+.video-container {
+    width: 100%;
+    max-width: 850px;
+    margin: 30px auto;
+}
+
+.video-title {
+    color: #00ff55;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.video-frame {
+    width: 100%;
+    background: #000;
+    border: 2px solid #00ff55;
+    border-radius: 12px;
+    overflow: hidden;
+    animation: greenGlow 2s infinite alternate;
+}
+
+@keyframes greenGlow {
+    from {
+        box-shadow: 0 0 4px #00ff55;
+    }
+
+    to {
+        box-shadow:
+            0 0 12px #00ff55,
+            0 0 25px rgba(0,255,85,0.5);
+    }
+}
+
+video {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: 75vh;
+    object-fit: contain;
+    background: #000;
+}
+
+.video-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 18px;
+}
+
+.views {
+    color: #00ff55;
+    font-size: 14px;
+}
+
+.download-btn {
+    display: inline-block;
+    background: #00aa44;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.download-btn:hover {
+    background: #00ff55;
+    color: black;
+}
+
+.browser-note {
+    color: #999;
+    font-size: 12px;
+    margin-top: 15px;
+}
+
+@media(max-width: 600px) {
+    .video-info {
+        justify-content: center;
+    }
+
+    .video-container {
+        margin-top: 20px;
+    }
+
+    .video-title {
+        font-size: 18px;
+    }
+}
+
+@media(prefers-reduced-motion: reduce) {
+    .video-frame {
+        animation: none;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="video-container">
+
+    <h2 class="video-title">
+        MORISHKIII | KHATHAZA
+    </h2>
+
+    <div class="video-frame">
+
+        <video
+            id="myVideo"
+            controls
+            playsinline
+            preload="metadata"
+        >
+
+            <!-- Primary format -->
+            <source src="lv_0_20261215125750 (1).mp4"
+                    type="video/mp4">
+
+            <!-- Alternative format -->
+            <source src="Morishkiii-Video.webm"
+                    type="video/webm">
+
+            Your browser does not support HTML5 video.
+
+            <a href="lv_0_20261215125750 (1).mp4">
+                Download the video here.
+            </a>
+
+        </video>
+
+    </div>
+
+    <div class="video-info">
+
+        <div class="views">
+            👁 <span id="viewCount">0</span> Views
+        </div>
+
+        <a
+            href="lv_0_20261215125750 (1).mp4"
+            class="download-btn"
+            download="Morishkiii-KHATAZA.mp4"
+        >
+            ⬇ DOWNLOAD VIDEO
+        </a>
+
+    </div>
+
+    <p class="browser-note">
+        Best viewed in Chrome, Safari, Firefox or Edge.
+    </p>
+
+</div>
+
+<script>
+
+const video = document.getElementById("myVideo");
+
+const viewDisplay = document.getElementById("viewCount");
+
+let views = Number(
+    localStorage.getItem("morishkiiiViews")
+) || 0;
+
+viewDisplay.textContent = views;
+
+let counted = false;
+
+video.addEventListener("play", function() {
+
+    if (!counted) {
+
+        views++;
+
+        localStorage.setItem(
+            "morishkiiiViews",
+            views
+        );
+
+        viewDisplay.textContent = views;
+
+        counted = true;
+    }
+
+});
+
+video.addEventListener("ended", function() {
+    counted = false;
+});
+
+video.addEventListener("error", function() {
+    console.log(
+        "Video could not be played. Check the video format and file URL."
+    );
+});
+
+</script>
+
+
 
 
         <!-- =================================================
